@@ -1,0 +1,9 @@
+LOG ANALYSIS REPORT
+
+Total Requests: 50000
+Total Errors: 24929
+
+Error Frequency:
+403: 8327
+500: 8308
+404: 8294

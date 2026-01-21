@@ -1,0 +1,20 @@
+DASHBOARD SNAPSHOT
+==================
+
+
+--- summary_report.txt ---
+LOG ANALYSIS REPORT
+
+Total Requests: 50000
+Total Errors: 24929
+
+Error Frequency:
+403: 8327
+500: 8308
+404: 8294
+
+--- prediction.txt ---
+WARNING: Increasing error trend detected. Possible incident in near future.
+--- alerts.txt ---
+HIGH ERROR RATE ALERT
+ML ANOMALY ALERT

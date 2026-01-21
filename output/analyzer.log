@@ -1,0 +1,105 @@
+2026-01-21 10:12:24,154 - INFO - Log File Analyzer Started
+2026-01-21 10:12:24,264 - INFO - Total invalid log entries: 0
+2026-01-21 10:12:24,339 - INFO - Summary report generated
+2026-01-21 10:12:25,232 - INFO - Error distribution chart saved
+2026-01-21 10:12:25,232 - INFO - Log File Analyzer Completed Successfully
+2026-01-21 10:22:13,497 | INFO | Log Analyzer Started
+2026-01-21 10:22:31,829 | INFO | Invalid entries: 0
+2026-01-21 10:22:31,910 | INFO | Text summary report generated
+2026-01-21 10:22:31,914 | INFO | CSV report exported
+2026-01-21 10:22:32,538 | INFO | Log Analyzer Completed Successfully
+2026-01-21 10:27:24,979 | INFO | Log File Analyzer Started
+2026-01-21 10:27:43,290 | INFO | Invalid log entries: 0
+2026-01-21 10:27:43,370 | INFO | Summary report generated
+2026-01-21 10:27:43,375 | INFO | CSV report exported
+2026-01-21 10:27:43,493 | INFO | Error distribution chart saved
+2026-01-21 10:27:43,603 | INFO | Error trend chart saved
+2026-01-21 10:27:43,969 | INFO | ML anomalies detected: 499
+2026-01-21 10:27:44,084 | INFO | Anomaly distribution chart saved
+2026-01-21 10:27:44,084 | INFO | Log File Analyzer Completed Successfully
+2026-01-21 10:34:00,699 | INFO | Log File Analyzer Started
+2026-01-21 10:38:43,439 | INFO | Log File Analyzer Started
+2026-01-21 10:39:02,205 | INFO | Invalid log entries: 0
+2026-01-21 10:39:02,273 | INFO | Summary report generated
+2026-01-21 10:39:02,908 | INFO | Anomalies detected: 492
+2026-01-21 10:39:03,158 | WARNING | DDoS-like events detected: 0
+2026-01-21 10:39:03,158 | CRITICAL | HIGH ERROR RATE: 49.95%
+2026-01-21 10:39:03,158 | CRITICAL | ML ALERT: High anomaly count (492)
+2026-01-21 10:39:03,158 | INFO | Log File Analyzer Completed Successfully
+2026-01-21 10:42:13,409 | INFO | Log File Analyzer Started
+2026-01-21 10:42:31,249 | INFO | Invalid log entries: 0
+2026-01-21 10:42:31,307 | INFO | Summary report generated
+2026-01-21 10:42:31,904 | INFO | Anomalies detected: 490
+2026-01-21 10:42:32,110 | WARNING | DDoS-like events detected: 0
+2026-01-21 10:42:32,110 | CRITICAL | HIGH ERROR RATE: 49.83%
+2026-01-21 10:42:32,110 | CRITICAL | ML ALERT: High anomaly count (490)
+2026-01-21 10:42:32,110 | INFO | Log File Analyzer Completed Successfully
+2026-01-21 10:43:02,446 | INFO | Log File Analyzer Started
+2026-01-21 10:43:20,733 | INFO | Invalid log entries: 0
+2026-01-21 10:43:20,811 | INFO | Summary report generated
+2026-01-21 10:43:21,426 | INFO | Anomalies detected: 490
+2026-01-21 10:43:21,614 | WARNING | DDoS-like events detected: 0
+2026-01-21 10:43:21,614 | CRITICAL | HIGH ERROR RATE: 49.83%
+2026-01-21 10:43:21,614 | CRITICAL | ML ALERT: High anomaly count (490)
+2026-01-21 10:43:21,614 | INFO | Log File Analyzer Completed Successfully
+2026-01-21 10:43:30,913 | INFO | Log File Analyzer Started
+2026-01-21 10:43:49,292 | INFO | Invalid log entries: 0
+2026-01-21 10:43:49,359 | INFO | Summary report generated
+2026-01-21 10:43:49,975 | INFO | Anomalies detected: 490
+2026-01-21 10:43:50,176 | WARNING | DDoS-like events detected: 0
+2026-01-21 10:43:50,181 | CRITICAL | HIGH ERROR RATE: 49.83%
+2026-01-21 10:43:50,181 | CRITICAL | ML ALERT: High anomaly count (490)
+2026-01-21 10:43:50,181 | INFO | Log File Analyzer Completed Successfully
+2026-01-21 10:47:59,955 | INFO | Log File Analyzer Started
+2026-01-21 10:48:18,185 | INFO | Invalid log entries: 0
+2026-01-21 10:48:18,252 | INFO | Summary report generated
+2026-01-21 10:48:18,868 | INFO | Anomalies detected: 490
+2026-01-21 10:48:19,068 | WARNING | DDoS-like events detected: 0
+2026-01-21 10:48:19,068 | CRITICAL | HIGH ERROR RATE: 49.83%
+2026-01-21 10:48:19,068 | CRITICAL | ML ALERT: High anomaly count (490)
+2026-01-21 10:48:19,068 | INFO | Log File Analyzer Completed Successfully
+2026-01-21 10:55:50,742 | INFO | Log File Analyzer Started
+2026-01-21 10:56:08,971 | INFO | Invalid log entries: 0
+2026-01-21 10:56:09,054 | INFO | Summary report generated
+2026-01-21 10:56:09,671 | INFO | Anomalies detected: 490
+2026-01-21 10:56:09,872 | WARNING | DDoS-like events detected: 0
+2026-01-21 10:56:09,872 | CRITICAL | HIGH ERROR RATE: 49.83%
+2026-01-21 10:56:09,872 | CRITICAL | ML ALERT: High anomaly count (490)
+2026-01-21 10:56:09,872 | INFO | Log File Analyzer Completed Successfully
+2026-01-21 10:59:52,842 | INFO | Log File Analyzer Started
+2026-01-21 11:00:11,955 | INFO | Invalid log entries: 0
+2026-01-21 11:00:12,022 | INFO | Summary report generated
+2026-01-21 11:00:12,711 | INFO | Anomalies detected: 490
+2026-01-21 11:00:12,931 | WARNING | DDoS-like events detected: 0
+2026-01-21 11:00:12,935 | CRITICAL | HIGH ERROR RATE: 49.83%
+2026-01-21 11:00:12,935 | CRITICAL | ML ALERT: High anomaly count (490)
+2026-01-21 11:00:12,936 | INFO | Log File Analyzer Completed Successfully
+2026-01-21 11:01:03,721 | INFO | Log File Analyzer Started
+2026-01-21 11:01:22,057 | INFO | Invalid log entries: 0
+2026-01-21 11:01:22,141 | INFO | Summary report generated
+2026-01-21 11:01:22,757 | INFO | Anomalies detected: 490
+2026-01-21 11:01:22,940 | WARNING | DDoS-like events detected: 0
+2026-01-21 11:01:22,957 | CRITICAL | HIGH ERROR RATE: 49.83%
+2026-01-21 11:01:22,957 | CRITICAL | ML ALERT: High anomaly count (490)
+2026-01-21 11:01:22,957 | INFO | Log File Analyzer Completed Successfully
+2026-01-21 11:10:51,915 | INFO | Log File Analyzer Started
+2026-01-21 11:11:10,437 | INFO | Invalid log entries: 0
+2026-01-21 11:11:10,513 | INFO | Summary report generated
+2026-01-21 11:11:11,192 | INFO | Anomalies detected: 490
+2026-01-21 11:11:11,400 | WARNING | DDoS-like events detected: 0
+2026-01-21 11:11:11,404 | CRITICAL | HIGH ERROR RATE: 49.83%
+2026-01-21 11:11:11,404 | CRITICAL | ML ALERT: High anomaly count (490)
+2026-01-21 11:11:11,404 | INFO | Log File Analyzer Completed Successfully
+2026-01-21 11:15:03,923 | INFO | Invalid log entries skipped: 0
+2026-01-21 11:19:03,320 | INFO | Invalid log entries skipped: 0
+2026-01-21 11:19:04,069 | INFO | Analyzer completed successfully
+2026-01-21 11:20:13,550 | INFO | Invalid log entries skipped: 0
+2026-01-21 11:20:14,327 | INFO | Analyzer completed successfully
+2026-01-21 11:20:16,759 | INFO | Invalid log entries skipped: 0
+2026-01-21 11:20:17,559 | INFO | Analyzer completed successfully
+2026-01-21 11:20:39,578 | INFO | Invalid log entries skipped: 0
+2026-01-21 11:20:40,299 | INFO | Analyzer completed successfully
+2026-01-21 12:10:11,371 | INFO | Invalid log entries skipped: 0
+2026-01-21 12:10:12,142 | INFO | Analyzer completed successfully
+2026-01-21 12:11:35,959 | INFO | Invalid log entries skipped: 0
+2026-01-21 12:11:36,664 | INFO | Analyzer completed successfully
